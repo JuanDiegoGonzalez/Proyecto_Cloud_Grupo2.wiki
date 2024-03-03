@@ -1,11 +1,3 @@
-## Estructura de la Wiki
-
-La Wiki estará organizada en secciones para cada entrega, con los siguientes apartados:
-
-- Descripción: Resumen de la entrega.
-- Requerimientos: Lista detallada de los requisitos para la entrega.
-- Archivos: Documentos, diagramas, código y otros archivos relevantes.
-
 ## Descripción
 
 [Descripción de la entrega aquí]
