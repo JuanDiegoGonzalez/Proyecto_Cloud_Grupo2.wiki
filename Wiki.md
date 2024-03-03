@@ -44,7 +44,7 @@ solicitudes de forma concurrente.
 
 ### Diagrama de Despliegue
 
-![Diagrama de Despliegue](ruta/a/imagen.png)
+![_Figura 1. Diagrama de despliegue._](../docs/Despliegue.jpg)
 
 ### Pasos para Ejecutar la Aplicación
 
