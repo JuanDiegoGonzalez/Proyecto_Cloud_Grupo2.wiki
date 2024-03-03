@@ -1,5 +1,3 @@
-# Wiki de Proyecto
-
 ## Estructura de la Wiki
 
 La Wiki estará organizada en secciones para cada entrega, con los siguientes apartados:
