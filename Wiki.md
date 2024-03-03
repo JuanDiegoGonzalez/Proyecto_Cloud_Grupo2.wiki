@@ -38,7 +38,7 @@ solicitudes de forma concurrente.
    - Desplegar la aplicación utilizando contenedores y Docker Compose.
    - Proporcionar colecciones y documentación en Postman para facilitar la interacción y pruebas con la API Rest.
    - Desarrollar una aplicación que permita convertir documentos a formato PDF, partiendo de archivos en formatos DOCX, PPTX, XLSX y ODT.
-   - Vídeo de sustentación de la solución.
+   - Video de sustentación de la solución.
 
 ## Archivos
 
